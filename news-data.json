@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-29",
+    "kind": "Preprint",
+    "title": "Recovering affine transformations, recognizing shapes",
+    "html": "<article class=\"news-item\" data-category=\"Preprint\" data-paper=\"2611.40043\" data-date=\"2026-11-29\"><div class=\"meta\"><span class=\"tag\">Preprint</span><span>29 November 2026</span></div><h2>Recovering affine transformations, recognizing shapes</h2><p>New preprint with Christos Sonis and Gitta Kutyniok: <em>From Affine Transformations to Orthogonal Orbits: A Radon-CDT Metric on Affine Classes</em>. We develop an affine-invariant Radon-CDT representation that distinguishes affine classes. Whitening reduces the comparison to orthogonal alignment, giving a sliced Wasserstein metric for classification and recovery of affine transformations.</p><figure><a href=\"assets/affine-radon-cdt-shape-recovery.png\" aria-label=\"Open full-size affine-recovery illustration\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/affine-radon-cdt-shape-recovery.png\" width=\"2080\" height=\"450\" style=\"display:block;width:100%;height:auto;max-height:none\" alt=\"Two Chinese-character recovery examples, each showing a template, an affine-transformed query, and the query with the recovered contour in red.\"></a><figcaption>Figure 5: recovering affine transformations of Chinese characters, with reflection. Each group shows the template, transformed query and recovered contour; condition numbers 1 (left) and 8 (right). Extracted from the preprint, with column labels added. <a href=\"https://arxiv.org/abs/2611.40043v1\">Source preprint ↗</a></figcaption></figure><div class=\"links\"><a href=\"https://arxiv.org/abs/2611.40043v1\">Read preprint (v1) <span aria-hidden=\"true\">↗</span></a><a href=\"https://arxiv.org/abs/2611.40043\">Latest version <span aria-hidden=\"true\">↗</span></a><a href=\"https://arxiv.org/pdf/2611.40043v1\">PDF <span aria-hidden=\"true\">↗</span></a></div></article>",
+    "paper": "2611.40043"
+  },
+  {
     "date": "2026-11-24",
     "kind": "Conference",
     "title": "From operator norms to randomized low-rank SVD — next at TUM",
